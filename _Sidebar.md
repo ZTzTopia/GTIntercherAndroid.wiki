@@ -1,0 +1,2 @@
+- [Home](https://github.com/ZTzTopia/GTIntercherAndroid/wiki)
+- [Lua Api](https://github.com/ZTzTopia/GTIntercherAndroid/wiki/Lua-Api)
