@@ -1,6 +1,6 @@
 [Home](Home) ▸ **Lua Api**
 
-# Reference
+## Reference
 - [Functions](Functions)
 - [Enums](Enums)
 - [Structs](Structs)
