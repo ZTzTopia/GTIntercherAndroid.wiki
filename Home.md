@@ -2,7 +2,7 @@
 
 For lua api documentation: [Lua Api documentation](https://github.com/ZTzTopia/GTIntercherAndroid/wiki/Lua-Api)
 
-## 💻 Requirements
+## Requirements
 The following dependencies are required to build the library from source.
 - Windows
   - [Android Studio](https://developer.android.com/studio).
@@ -12,7 +12,7 @@ The following dependencies are required to build the library from source.
   - [Android SDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-sdk)
   - [Android NDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-ndk)
 
-## 🔨 Building
+## Building
 - Android
 
   Download the [Android SDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-sdk) and [Android NDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-ndk).
