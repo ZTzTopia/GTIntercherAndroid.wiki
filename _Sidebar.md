@@ -1,2 +1,6 @@
 - [Home](https://github.com/ZTzTopia/GTIntercherAndroid/wiki)
 - [Lua Api](https://github.com/ZTzTopia/GTIntercherAndroid/wiki/Lua-Api)
+  - [Function](https://github.com/ZTzTopia/GTIntercherAndroid/wiki/Function)
+    - [Memory](https://github.com/ZTzTopia/GTIntercherAndroid/wiki/Function-Memory)
+  - [Enum](https://github.com/ZTzTopia/GTIntercherAndroid/wiki/Enum)
+  - [Struct](https://github.com/ZTzTopia/GTIntercherAndroid/wiki/Struct)
