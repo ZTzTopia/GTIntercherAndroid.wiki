@@ -6,7 +6,7 @@ For lua api documentation: [Lua Api documentation](https://github.com/ZTzTopia/G
 The following dependencies are required to build from source.
 - [Termux](https://github.com/termux/termux-app/releases)
 - [Android SDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-sdk)
-- [Android NDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-ndk)
+- [Android NDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/ndk-r24)
 
 The following steps are for building from source.
 Download the [Android SDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-sdk) and [Android NDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-ndk).
