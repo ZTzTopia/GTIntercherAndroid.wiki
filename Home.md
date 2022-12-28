@@ -2,46 +2,40 @@
 
 For lua api documentation: [Lua Api documentation](https://github.com/ZTzTopia/GTIntercherAndroid/wiki/Lua-Api)
 
-## Requirements
-The following dependencies are required to build the library from source.
-- Windows
-  - [Android Studio](https://developer.android.com/studio).
+## Build for Android
+The following dependencies are required to build from source.
+- [Termux](https://github.com/termux/termux-app/releases)
+- [Android SDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-sdk)
+- [Android NDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-ndk)
 
-- Android
-  - [Termux](https://github.com/termux/termux-app/releases)
-  - [Android SDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-sdk)
-  - [Android NDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-ndk)
+The following steps are for building from source.
+Download the [Android SDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-sdk) and [Android NDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-ndk).
 
-## Building
-- Android
+```bash
+# install openjdk-17
+pkg install openjdk-17
 
-  Download the [Android SDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-sdk) and [Android NDK](https://github.com/Lzhiyong/termux-ndk/releases/tag/android-ndk).
+# install gradle
+pkg install gradle
+```
 
-  ```bash
-  # install openjdk-17
-  pkg install openjdk-17
+Add a `local.properties` file to the root of the project as below
+```local.properties
+# modify the local.properties file
+# although ndk.dir has been deprecated, but it still works
+sdk.dir=/path/to/android-sdk
+ndk.dir=/path/to/android-ndk
+# for example:
+sdk.dir=/data/data/com.termux/files/home/android-sdk
+ndk.dir=/data/data/com.termux/files/home/android-ndk-r23b
+```
 
-  # install gradle
-  pkg install gradle
-  ```
+Execute the `gradle build` command to start building the android app, when building for the first time, the below error will occur.
+this is because the gradle plugin will download a corresponding version of `aapt2-7.0.3-7396180-linux.jar`, we need to replace it.
 
-  Add a `local.properties` file to the root of the project as below
-  ```local.properties
-  # modify the local.properties file
-  # although ndk.dir has been deprecated, but it still works
-  sdk.dir=/path/to/android-sdk
-  ndk.dir=/path/to/android-ndk
-  # for example:
-  sdk.dir=/data/data/com.termux/files/home/android-sdk
-  ndk.dir=/data/data/com.termux/files/home/android-ndk-r23b
-  ```
+![](https://github.com/Lzhiyong/termux-ndk/blob/master/build-app/screenshot/build_aapt2_error1.jpg)
 
-  Execute the `gradle build` command to start building the android app, when building for the first time, the below error will occur.
-  this is because the gradle plugin will download a corresponding version of `aapt2-7.0.3-7396180-linux.jar`, we need to replace it.
-
-  ![](https://github.com/Lzhiyong/termux-ndk/blob/master/build-app/screenshot/build_aapt2_error1.jpg)
-
-  Replace the aapt2 in `aapt2-7.0.3-7396180-linux.jar` with [aapt2-7.0.3-7396180-linux.jar](https://www.mediafire.com/file/7lclq4xaij3jiwg/aapt2-7.0.3-7396180-linux.jar/file) or [Making AGP jar file](https://github.com/Lzhiyong/termux-ndk/tree/master/build-app#making-agp-jar-file) you need [sdk-tools/build-tools/aapt2](https://github.com/Lzhiyong/sdk-tools/releases)
+Replace the aapt2 in `aapt2-7.0.3-7396180-linux.jar` with [aapt2-7.0.3-7396180-linux.jar](https://www.mediafire.com/file/7lclq4xaij3jiwg/aapt2-7.0.3-7396180-linux.jar/file) or [Making AGP jar file](https://github.com/Lzhiyong/termux-ndk/tree/master/build-app#making-agp-jar-file) you need [sdk-tools/build-tools/aapt2](https://github.com/Lzhiyong/sdk-tools/releases)
 
   ```bash
   # aapt2 is inside the jar file(aapt2-7.0.3-7396180-linux.jar)
@@ -52,8 +46,8 @@ The following dependencies are required to build the library from source.
   cp /path/to/aapt2-7.0.3-7396180-linux.jar /the/output/from/find/command
   ```
 
-  ![](https://github.com/Lzhiyong/termux-ndk/blob/master/build-app/screenshot/build_aapt2_error2.jpg)
+![](https://github.com/Lzhiyong/termux-ndk/blob/master/build-app/screenshot/build_aapt2_error2.jpg)
 
-  If an error occurs during the build app, this may be a network problem, please execute the `gradle build` again or execute the `gradle build --info` for more information.
+If an error occurs during the build app, this may be a network problem, please execute the `gradle build` again or execute the `gradle build --info` for more information.
 
-  **Tutorial by: https://github.com/Lzhiyong/termux-ndk/tree/master/build-app**
+**Tutorial by: [Lzhiyong/termux-ndk](https://github.com/Lzhiyong/termux-ndk/tree/master/build-app)**
